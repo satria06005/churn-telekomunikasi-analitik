@@ -31,11 +31,6 @@ Metode yang digunakan meliputi pembersihan data, EDA, praproses dalam Scikit-Lea
 │   │   └── Customer Churn.csv
 │   └── processed/                # Dataset bersih hasil wrangling (dibuat oleh notebook 01)
 │       └── churn_clean.csv
-├── docs/
-│   ├── Proposal_UTS.pdf          # Laporan proposal proyek (Evaluasi UTS)
-│   ├── Paper_Final_UAS.pdf       # Naskah paper ilmiah final (format IMRaD)
-│   ├── Proof_Submission.pdf      # Bukti pengiriman paper (belum tersedia, diunggah setelah submission)
-│   └── figures/                  # Gambar yang dipakai di README dan naskah
 ├── notebooks/
 │   ├── 01_preliminary_eda.ipynb          # Analisis eksploratif awal dan data cleaning
 │   ├── 02_advanced_eda_visual.ipynb      # Visualisasi data multivariat (Seaborn/Matplotlib)
@@ -90,8 +85,6 @@ Jalankan notebook secara berurutan dari atas ke bawah: `01` lalu `02` lalu `03`.
 
 ## Temuan Utama & Visualisasi (Key Insights)
 
-![Churn rate menurut segmen K-Means](docs/figures/churn_per_segmen.png)
-
 - **Wawasan 1: Keluhan dan status tidak aktif adalah sinyal terkuat.** Pelanggan yang pernah mengeluh memiliki churn rate 82,6%, dibanding 9,8% pada pelanggan yang tidak pernah mengeluh. Pelanggan berstatus tidak aktif memiliki churn rate 47,5%, dibanding 5,6% pada pelanggan aktif.
 - **Wawasan 2: Dua segmen berisiko tinggi perlu penanganan berbeda.** Segmen dengan pemakaian nol (churn 52,2%) perlu diverifikasi status layanannya. Segmen pemakaian rendah dan tidak aktif (churn 43,2%) cocok untuk program reaktivasi. Keduanya hanya mencakup 30,6% pelanggan, tetapi memuat 86,5% pelanggan churn.
 
@@ -109,8 +102,8 @@ Random Forest dituning dengan validasi silang 5-lipatan berstrata (`n_estimators
 
 ## Luaran Lain (Deliverables & Paper Submission)
 
-- **Naskah Paper Final (PDF):** [docs/Paper_Final_UAS.pdf](docs/Paper_Final_UAS.pdf)
-- **Bukti Pengiriman Paper (Proof of Submission):** belum tersedia, akan diunggah sebagai `docs/Proof_Submission.pdf` setelah naskah dikirim
+- **Naskah Paper Final (PDF):** dikumpulkan terpisah sesuai instruksi, tidak disertakan dalam repository
+- **Bukti Pengiriman Paper (Proof of Submission):** belum tersedia, akan dilampirkan setelah naskah dikirim
 - **Jurnal / Konferensi Sasaran:** [isi nama jurnal]
 
 ## Lisensi
