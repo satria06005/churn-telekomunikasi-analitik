@@ -8,13 +8,9 @@ Studi kasus churn pelanggan menggunakan **Iranian Churn Dataset** (UCI Machine L
 
 | Berkas | Keterangan |
 |---|---|
-| `Customer Churn.csv` | Data mentah (3.150 baris, 14 kolom) dari UCI |
+| `Customer Churn.csv` | Dataset mentah dari UCI (3.150 baris, 14 kolom) |
 | `EDA_Awal_Churn_Telekomunikasi.ipynb` | Tahap UTS: pembersihan data dan EDA awal |
 | `Modeling_Churn_Telekomunikasi.ipynb` | Tahap UAS: pipeline, Random Forest vs Logistic Regression, uji sensitivitas, SHAP, dan K-Means |
-| `outputs/` | Tabel hasil, grafik, dan model tersimpan (`.joblib`) |
-| `paper/Paper_Churn_Telekomunikasi.docx` | Naskah paper |
-| `Laporan_Akhir_Capstone_Churn_Telekomunikasi.pdf` | Laporan akhir capstone project (end-to-end) |
-| `Proposal_Churn_Telekomunikasi.pdf` | Proposal proyek (tahap UTS) |
 | `requirements.txt` | Daftar pustaka Python |
 
 ## Cara menjalankan ulang
@@ -23,7 +19,7 @@ Studi kasus churn pelanggan menggunakan **Iranian Churn Dataset** (UCI Machine L
 2. Letakkan `Customer Churn.csv` di folder yang sama dengan notebook.
 3. Jalankan `EDA_Awal_Churn_Telekomunikasi.ipynb`, lalu `Modeling_Churn_Telekomunikasi.ipynb` dari atas ke bawah.
 
-Seed acak dikunci pada `random_state=42`, sehingga hasil dapat direproduksi.
+Seed acak dikunci pada `random_state=42`, sehingga hasil dapat direproduksi. Menjalankan notebook pemodelan akan membuat folder `outputs/` secara otomatis.
 
 ## Ringkasan hasil
 

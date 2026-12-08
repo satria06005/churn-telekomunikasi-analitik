@@ -1,7 +1,0 @@
-model,F1 churn,ROC-AUC,PR-AUC,Precision churn,Recall churn,Akurasi
-Random Forest,0.8634,0.9814,0.8589,0.8404,0.8876,0.9561
-Logistic Regression,0.6383,0.9245,0.7667,0.5137,0.8427,0.8509
-RF tanpa Status & Customer Value,0.8634,0.9764,0.8126,0.8404,0.8876,0.9561
-LR tanpa Status & Customer Value,0.5926,0.9046,0.713,0.5039,0.7191,0.8456
-RF data sebelum dedup,0.8995,0.9845,0.8871,0.8545,0.9495,0.9667
-LR data sebelum dedup,0.6357,0.9242,0.7788,0.5157,0.8283,0.8508
