@@ -1,0 +1,3 @@
+model,cv_f1_churn,parameter_terbaik
+Random Forest,0.8686,"{""clf__max_depth"": null, ""clf__min_samples_leaf"": 1, ""clf__n_estimators"": 200}"
+Logistic Regression,0.6581,"{""clf__C"": 10}"

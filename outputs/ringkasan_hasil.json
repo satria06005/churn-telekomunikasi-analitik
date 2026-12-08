@@ -1,0 +1,13 @@
+{
+  "data_bersih": [
+    2850,
+    13
+  ],
+  "data_latih": 2280,
+  "data_uji": 570,
+  "rf_test_f1_churn": 0.8633879781420765,
+  "rf_test_roc_auc": 0.9814057791585881,
+  "lr_test_f1_churn": 0.6382978723404256,
+  "lr_test_roc_auc": 0.9245135368730873,
+  "k_kmeans": 4
+}
