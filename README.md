@@ -10,12 +10,12 @@
 
 Kelompok 04, Kelas IF-7-A. Peran disusun berdasarkan rencana kerja pada proposal.
 
-| NIM | Nama Lengkap | Peran / Tanggung Jawab Utama | Kontak / LinkedIn |
+| NIM | Nama Lengkap | Peran / Tanggung Jawab Utama | Email |
 |---|---|---|---|
-| 230102028 | Azka Nail AA | Data Engineer, pembersihan data dan EDA awal | [isi tautan] |
-| 230102045 | Faridz Yogaswara Pratama | Lead ML, pelatihan Random Forest dan Logistic Regression dengan validasi silang | [isi tautan] |
-| 230102122 | Satria Fajar Nuralim | Evaluasi model, uji sensitivitas, penulisan dan pengumpulan paper | [isi tautan] |
-| 230102043 | Fahmy Muhammad Nurfadilah | Interpretasi SHAP, segmentasi K-Means, integrasi naskah | [isi tautan] |
+| 230102028 | Azka Nail AA | Data Engineer, pembersihan data dan EDA awal | azksnail30@gmail.com |
+| 230102045 | Faridz Yogaswara Pratama | Lead ML, pelatihan Random Forest dan Logistic Regression dengan validasi silang | faridzzyp@gmail.com |
+| 230102122 | Satria Fajar Nuralim | Evaluasi model, uji sensitivitas, penulisan dan pengumpulan paper | satrianuralim17@gmail.com |
+| 230102043 | Fahmy Muhammad Nurfadilah | Interpretasi SHAP, segmentasi K-Means, integrasi naskah | fahmimuhammadnurfadilah@gmail.com |
 
 ## Ringkasan Eksekutif
 
