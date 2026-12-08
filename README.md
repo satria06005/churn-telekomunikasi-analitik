@@ -13,6 +13,7 @@ Studi kasus churn pelanggan menggunakan **Iranian Churn Dataset** (UCI Machine L
 | `Modeling_Churn_Telekomunikasi.ipynb` | Tahap UAS: pipeline, Random Forest vs Logistic Regression, uji sensitivitas, SHAP, dan K-Means |
 | `outputs/` | Tabel hasil, grafik, dan model tersimpan (`.joblib`) |
 | `paper/Paper_Churn_Telekomunikasi.docx` | Naskah paper |
+| `Laporan_Akhir_Capstone_Churn_Telekomunikasi.pdf` | Laporan akhir capstone project (end-to-end) |
 | `Proposal_Churn_Telekomunikasi.pdf` | Proposal proyek (tahap UTS) |
 | `requirements.txt` | Daftar pustaka Python |
 
