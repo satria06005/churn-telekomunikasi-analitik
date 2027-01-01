@@ -21,7 +21,7 @@ Kelompok 04, Kelas IF-7-A. Peran disusun berdasarkan rencana kerja pada proposal
 
 Churn pelanggan, yaitu berhentinya pelanggan dari sebuah layanan, merugikan operator telekomunikasi karena mendapatkan pelanggan baru umumnya jauh lebih mahal daripada mempertahankan pelanggan lama. Proyek ini bertujuan membantu tim retensi menentukan pelanggan yang perlu didahulukan dan strategi yang sesuai untuk tiap kelompok. Penelitian ini menggunakan Iranian Churn Dataset dari UCI Machine Learning Repository, yang berisi 3.150 pelanggan selama 12 bulan. Setelah 300 baris duplikat dihapus, tersisa 2.850 pelanggan, dengan 446 di antaranya churn (15,65%).
 
-Metode yang digunakan meliputi pembersihan data, EDA, praproses dalam Scikit-Learn Pipeline, dan pelatihan Random Forest dan Logistic Regression dengan validasi silang berstrata. Interpretasi fitur dilakukan dengan koefisien Logistic Regression dan SHAP, lalu pelanggan disegmentasi dengan K-Means. Random Forest memperoleh F1-score kelas churn 0,863 dan ROC-AUC 0,981 pada data uji, lebih tinggi dibanding Logistic Regression (0,638 dan 0,925). Segmentasi menghasilkan dua segmen berisiko tinggi dengan churn 43% dan 52%, yang bersama-sama memuat 86% dari seluruh pelanggan churn.
+Metode yang digunakan meliputi pembersihan data, EDA, praproses dalam Scikit-Learn Pipeline, dan pelatihan Random Forest dan Logistic Regression dengan validasi silang berstrata. Interpretasi fitur dilakukan dengan koefisien Logistic Regression dan SHAP, lalu pelanggan disegmentasi dengan K-Means. Random Forest memperoleh F1-score kelas churn 0,863 dan ROC-AUC 0,981 pada data uji, lebih tinggi dibanding Logistic Regression (0,638 dan 0,925). Segmentasi K-Means tanpa fitur `Status` dan `Customer Value` menghasilkan tiga klaster (k = 3). Klaster pemakaian rendah memiliki churn 37,9% dan memuat 42,8% dari seluruh pelanggan churn, sedangkan klaster pemakaian tinggi berkontrak memiliki churn 2,6%.
 
 ## Struktur Repositori
 
@@ -86,14 +86,15 @@ pip install -r requirements.txt
 jupyter notebook notebooks/
 ```
 
-Jalankan notebook secara berurutan dari atas ke bawah: `01` lalu `02` lalu `03`. Notebook 01 membuat `data/processed/churn_clean.csv` yang dipakai notebook 02. Notebook 03 menulis hasil ke folder `outputs/`. Seed acak dikunci pada `random_state=42`.
+Jalankan notebook secara berurutan dari atas ke bawah: `01` lalu `02` lalu `03`. Notebook 01 membuat `data/processed/churn_clean.csv` yang dipakai notebook 02. Notebook 03 menulis hasil ke folder `outputs/`. Folder ini tidak disertakan di repositori (tercantum di `.gitignore`) dan dibuat otomatis saat notebook dijalankan. Seed acak dikunci pada `random_state=42`.
 
 ## Temuan Utama & Visualisasi (Key Insights)
 
 ![Churn rate menurut segmen K-Means](docs/figures/churn_per_segmen.png)
 
 - **Wawasan 1: Keluhan dan status tidak aktif adalah sinyal terkuat.** Pelanggan yang pernah mengeluh memiliki churn rate 82,6%, dibanding 9,8% pada pelanggan yang tidak pernah mengeluh. Pelanggan berstatus tidak aktif memiliki churn rate 47,5%, dibanding 5,6% pada pelanggan aktif.
-- **Wawasan 2: Dua segmen berisiko tinggi perlu penanganan berbeda.** Segmen dengan pemakaian nol (churn 52,2%) perlu diverifikasi status layanannya. Segmen pemakaian rendah dan tidak aktif (churn 43,2%) cocok untuk program reaktivasi. Keduanya hanya mencakup 30,6% pelanggan, tetapi memuat 86,5% pelanggan churn.
+- **Wawasan 2: Klaster pemakaian rendah menjadi prioritas retensi.** Klaster pemakaian rendah (n = 504, 17,7% pelanggan) memiliki churn 37,9% dan memuat 42,8% pelanggan churn. Klaster ini cocok untuk program intervensi dini atau reaktivasi setelah status layanannya diverifikasi.
+- **Catatan sensitivitas.** Sub-klaster pemakaian nol (k = 4, churn 52,5%) dan segmentasi yang memasukkan `Status` (churn 52,2% dan 43,2%) dilaporkan sebagai sensitivitas. Angka ini tidak dijadikan temuan utama karena `Status` kemungkinan merupakan bagian dari proses churn.
 
 ## Performa Pemodelan Machine Learning
 
@@ -111,7 +112,7 @@ Random Forest dituning dengan validasi silang 5-lipatan berstrata (`n_estimators
 
 - **Naskah Paper Final (PDF):** [docs/Paper_Final_UAS.pdf](docs/Paper_Final_UAS.pdf)
 - **Bukti Pengiriman Paper (Proof of Submission):** belum tersedia, akan diunggah sebagai `docs/Proof_Submission.pdf` setelah naskah dikirim
-- **Jurnal / Konferensi Sasaran:** [isi nama jurnal]
+- **Jurnal / Konferensi Sasaran:** JUISI
 
 ## Lisensi
 
